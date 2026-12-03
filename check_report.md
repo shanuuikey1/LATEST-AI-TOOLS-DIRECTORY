@@ -1,12 +1,12 @@
 # 🔍 AI Tools Daily Check Report
-**Date:** 2026-12-01 19:44 UTC
+**Date:** 2026-12-03 00:52 UTC
 **Tools checked:** 65
-**Auto-changes (URL updates):** 1
+**Auto-changes (URL updates):** 0
 
 ## Summary
 
-- ✅ Healthy: 51
-- 🔀 Auto-fixed redirects: 1
+- ✅ Healthy: 52
+- 🔀 Auto-fixed redirects: 0
 - ⚠️ Blocked / needs manual check: 11
 - 📢 Version drift flagged: 1
 - ❌ Dead tools: 0
@@ -28,10 +28,6 @@
 - **Gamma**: ⚠️ Blocked (403) — may need manual check: https://gamma.app
 - **Looka**: ⚠️ Blocked (403) — may need manual check: https://looka.com
 - **Make (Integromat)**: ⚠️ Blocked (403) — may need manual check: https://www.make.com/en
-
-## 🔀 Auto-Fixed Redirects
-
-- **Grok (xAI)**: 🔀 Permanent redirect: https://x.ai/grok -> https://grok.com/product/grok
 
 
 ---
